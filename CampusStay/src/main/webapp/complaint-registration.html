@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Complaint Registration | CampusStay</title>
+
+    <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body>
+
+<a href="students-services.html" class="back-btn">← Back</a>
+
+<header>
+
+<h1>CampusStay</h1>
+
+<p class="tagline">
+
+Student Hostel Management System
+
+</p>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="students-services.html">Student Services</a>
+
+<a href="rooms.html">Rooms</a>
+
+<a href="fees.html">Fees</a>
+
+<a href="complaints.html">Complaints</a>
+
+<a href="logout">Logout</a>
+
+</nav>
+
+</header>
+
+<section class="complaint-section">
+
+<h2>Complaint Registration</h2>
+
+<p class="service-text">
+
+Submit your hostel complaint to the administration.
+
+</p>
+
+<form class="complaint-form" action="registerComplaint" method="post">
+
+<input
+type="text"
+name="complaintTitle"
+placeholder="Complaint Title"
+required>
+
+<select name="complaintCategory" required>
+
+<option value="">Select Complaint Category</option>
+
+<option value="Electrical">Electrical</option>
+
+<option value="Water">Water</option>
+
+<option value="Internet">Internet</option>
+
+<option value="Cleaning">Cleaning</option>
+
+<option value="Furniture">Furniture</option>
+
+<option value="Others">Others</option>
+
+</select>
+
+
+<textarea
+name="complaintDescription"
+rows="6"
+placeholder="Describe your complaint"
+required></textarea>
+
+<label>
+
+Upload Image (Optional)
+
+</label>
+
+<input type="file">
+
+<div class="button-group">
+
+<button type="submit">
+
+Submit Complaint
+
+</button>
+
+<button type="reset">
+
+Clear
+
+</button>
+
+</div>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 CampusStay | Student Hostel Management System
+
+</p>
+
+</footer>
+
+<!-- <script src="js/complaint-registration.js"></script> -->
+
+</body>
+
+</html>

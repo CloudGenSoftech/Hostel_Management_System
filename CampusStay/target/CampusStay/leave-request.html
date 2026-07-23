@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Leave Request | CampusStay</title>
+
+    <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body>
+
+<a href="students-services.html" class="back-btn">← Back to Student Services</a>
+
+<header>
+
+    <h1>CampusStay</h1>
+
+    <p class="tagline">
+        Student Hostel Management System
+    </p>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="students-services.html">Student Services</a>
+
+        <a href="rooms.html">Rooms</a>
+
+        <a href="fees.html">Fees</a>
+
+        <a href="complaints.html">Complaints</a>
+
+        <a href="logout">Logout</a>
+
+    </nav>
+
+</header>
+
+<section class="leave-section">
+
+    <h2>Hostel Leave Request</h2>
+
+    <p class="service-text">
+        Submit a leave request to the hostel administration.
+    </p>
+
+    <form class="leave-form" action="submitLeaveRequest" method="post">
+
+        <label>Leave From</label>
+
+        <input
+        type="date"
+        name="leaveFrom"
+        required>
+
+        <label>Leave To</label>
+
+        <input
+        type="date"
+        name="leaveTo"
+        required>
+
+        <input
+        type="text"
+        name="destination"
+        placeholder="Destination"
+        required>
+
+        <textarea
+        name="reason"
+        rows="5"
+        placeholder="Reason for Leave"
+        required></textarea>
+
+        <input
+        type="text"
+        name="guardianMobile"
+        placeholder="Parent / Guardian Contact Number"
+        required>
+
+        <div class="button-group">
+
+            <button type="submit">
+                Submit Request
+            </button>
+
+            <button type="reset">
+                Clear
+            </button>
+
+        </div>
+
+    </form>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 CampusStay | Student Hostel Management System
+    </p>
+
+</footer>
+
+<!-- Old JavaScript disabled because it was for static frontend validation -->
+<!-- <script src="js/leave-request.js"></script> -->
+
+</body>
+
+</html>
